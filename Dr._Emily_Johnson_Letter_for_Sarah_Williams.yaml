@@ -1,0 +1,264 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/renderletter/renderletter/refs/tags/v2.6/schema.json
+letter:
+  recommender_name: Dr. Emily Johnson
+  recommender_title: Professor of Computer Science
+  recommender_organization: Massachusetts Institute of Technology
+  recommender_email: jsmith@mit.edu
+  recommender_phone: +1-617-555-0100
+  recommender_address: |
+    32 Vassar Street, Room 32-G744
+    Cambridge, MA 02139
+  candidate_name: Sarah Williams
+  candidate_position: PhD Program in Machine Learning
+  recipient_name: Dr. Sarah Johnson
+  recipient_title: Director of Graduate Admissions
+  recipient_organization: Stanford University
+  recipient_address: |
+    Office of Graduate Admissions
+    Stanford University
+    Stanford, CA 94305
+  date: '2024-01-30'
+  subject: Recommendation for John Doe
+            - PhD Program Application
+  salutation: Dear Dr. Johnson
+  closing: Sincerely
+  opening_paragraph: |
+    I am writing to enthusiastically recommend John Doe for admission to your PhD program
+    in Machine Learning. I have known John for three years as his research advisor at MIT,
+    where he has worked in my laboratory on neural architecture search and efficient deep
+    learning systems. During this time, I have been consistently impressed by his exceptional
+    research abilities, intellectual curiosity, and collaborative spirit.
+  body_paragraphs:
+    - text:
+      title: Research Excellence
+      content: |
+        John has demonstrated exceptional research capabilities throughout his time in my
+        laboratory. His thesis work on efficient neural architecture search has resulted in
+        three publications in top-tier conferences (NeurIPS, ICML, and CVPR), with one paper
+        receiving the **Best Student Paper Award** at NeurIPS 2023. His research has been cited
+        over 150 times, remarkable for a graduate student. What sets John apart is not just his
+        productivity, but his ability to identify important research questions and develop
+        elegant, practical solutions.
+      bullets:
+    - text:
+      title: Technical Skills and Innovation
+      content: |
+        John possesses a rare combination of theoretical depth and practical engineering skills.
+        He has made significant contributions to our open-source framework, which now has over
+        5,000 GitHub stars and is used by researchers worldwide. His code is consistently
+        well-documented, efficient, and maintainable. Beyond implementation, John has developed
+        novel theoretical frameworks that have advanced our understanding of neural architecture
+        search complexity.
+      bullets:
+    - text:
+      title: Key Accomplishments
+      content:
+      bullets:
+        - Published 3 papers in top-tier conferences (NeurIPS, ICML, CVPR)
+        - Awarded Best Student Paper at NeurIPS 2023
+        - Received NSF Graduate Research Fellowship and Siebel Scholar recognition
+        - Maintained 4.0 GPA in graduate coursework while conducting full-time research
+        - Mentored 2 undergraduate students, both of whom published papers
+    - text: |
+        In addition to his research skills, John is an excellent communicator and collaborator.
+        He has presented his work at multiple international conferences and consistently receives
+        positive feedback for his clear, engaging presentations. Within our research group, he is
+        known for his willingness to help colleagues, his thoughtful feedback on others' work,
+        and his ability to foster productive discussions. He has co-organized our weekly reading
+        group and has been instrumental in creating a supportive, collaborative environment.
+      title:
+      content:
+      bullets:
+  closing_paragraph: |
+    In summary, I give John my highest recommendation without reservation. He is among the
+    top 5% of students I have worked with in my 20-year career. I am confident that he will
+    make significant contributions to your program and to the field of machine learning more
+    broadly. He has the intellectual horsepower, work ethic, creativity, and interpersonal
+    skills to become a leading researcher in his field. Please feel free to contact me if
+    you have any questions or would like to discuss John's qualifications in more detail.
+  signature_image:
+  letterhead_image:
+design:
+  theme: moderncv
+  # page:
+  #   size: us-letter
+  #   top_margin: 0.7in
+  #   bottom_margin: 0.7in
+  #   left_margin: 0.7in
+  #   right_margin: 0.7in
+  #   show_footer: true
+  #   show_top_note: true
+  # colors:
+  #   body: rgb(0, 0, 0)
+  #   name: rgb(0, 79, 144)
+  #   headline: rgb(0, 79, 144)
+  #   connections: rgb(0, 79, 144)
+  #   section_titles: rgb(0, 79, 144)
+  #   links: rgb(0, 79, 144)
+  #   footer: rgb(128, 128, 128)
+  #   top_note: rgb(128, 128, 128)
+  # typography:
+  #   line_spacing: 0.6em
+  #   alignment: justified
+  #   date_and_location_column_alignment: right
+  #   font_family:
+  #     body: Fontin
+  #     name: Fontin
+  #     headline: Fontin
+  #     connections: Fontin
+  #     section_titles: Fontin
+  #   font_size:
+  #     body: 10pt
+  #     name: 25pt
+  #     headline: 10pt
+  #     connections: 10pt
+  #     section_titles: 1.4em
+  #   small_caps:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: false
+  #   bold:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: false
+  # links:
+  #   underline: true
+  #   show_external_link_icon: false
+  # letter:
+  #   letterhead_alignment: left
+  #   body_text_alignment: justified
+  #   paragraph_spacing: 1em
+  #   signature_spacing: 3em
+  #   date_format: MONTH_NAME DAY, YEAR
+  # header:
+  #   alignment: left
+  #   photo_width: 4.15cm
+  #   photo_position: left
+  #   photo_space_left: 0cm
+  #   photo_space_right: 0.3cm
+  #   space_below_name: 0.7cm
+  #   space_below_headline: 0.7cm
+  #   space_below_connections: 0.7cm
+  #   connections:
+  #     phone_number_format: national
+  #     hyperlink: true
+  #     show_icons: true
+  #     display_urls_instead_of_usernames: false
+  #     separator: ''
+  #     space_between_connections: 0.5cm
+  # section_titles:
+  #   type: moderncv
+  #   line_thickness: 0.15cm
+  #   space_above: 0.55cm
+  #   space_below: 0.3cm
+  # sections:
+  #   allow_page_break: true
+  #   space_between_regular_entries: 1.2em
+  #   space_between_text_based_entries: 0.3em
+  #   show_time_spans_in: []
+  # entries:
+  #   date_and_location_width: 4.15cm
+  #   side_space: 0cm
+  #   space_between_columns: 0.3cm
+  #   allow_page_break: false
+  #   short_second_row: false
+  #   summary:
+  #     space_above: 0.1cm
+  #     space_left: 0cm
+  #   highlights:
+  #     bullet: •
+  #     nested_bullet: •
+  #     space_left: 0cm
+  #     space_above: 0.15cm
+  #     space_between_items: 0.1cm
+  #     space_between_bullet_and_text: 0.3em
+  # templates:
+  #   footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+  #   top_note: '*LAST_UPDATED CURRENT_DATE*'
+  #   single_date: MONTH_ABBREVIATION YEAR
+  #   date_range: START_DATE – END_DATE
+  #   time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+  #   one_line_entry:
+  #     main_column: '**LABEL:** DETAILS'
+  #   education_entry:
+  #     main_column: |-
+  #       **INSTITUTION**, DEGREE in AREA -- LOCATION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     degree_column:
+  #     date_and_location_column: DATE
+  #   normal_entry:
+  #     main_column: |-
+  #       **NAME** -- **LOCATION**
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: DATE
+  #   experience_entry:
+  #     main_column: |-
+  #       **POSITION**, COMPANY -- LOCATION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: DATE
+  #   publication_entry:
+  #     main_column: |-
+  #       **TITLE**
+  #       SUMMARY
+  #       AUTHORS
+  #       URL (JOURNAL)
+  #     date_and_location_column: DATE
+locale:
+  language: english
+  # last_updated: Last updated in
+  # default_salutation: Dear
+  # default_closing: Sincerely
+  # to_whom_it_may_concern: To Whom It May Concern
+  # subject_prefix: 'Re:'
+  # month: month
+  # months: months
+  # year: year
+  # years: years
+  # present: present
+  # month_abbreviations:
+  #   - Jan
+  #   - Feb
+  #   - Mar
+  #   - Apr
+  #   - May
+  #   - June
+  #   - July
+  #   - Aug
+  #   - Sept
+  #   - Oct
+  #   - Nov
+  #   - Dec
+  # month_names:
+  #   - January
+  #   - February
+  #   - March
+  #   - April
+  #   - May
+  #   - June
+  #   - July
+  #   - August
+  #   - September
+  #   - October
+  #   - November
+  #   - December
+settings:
+  current_date: '2026-01-31'
+  render_command:
+    design:
+    locale:
+    typst_path: renderletter_output/NAME_IN_SNAKE_CASE_LETTER.typ
+    pdf_path: renderletter_output/NAME_IN_SNAKE_CASE_LETTER.pdf
+    markdown_path: renderletter_output/NAME_IN_SNAKE_CASE_LETTER.md
+    html_path: renderletter_output/NAME_IN_SNAKE_CASE_LETTER.html
+    png_path: renderletter_output/NAME_IN_SNAKE_CASE_LETTER.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
+  bold_keywords: []

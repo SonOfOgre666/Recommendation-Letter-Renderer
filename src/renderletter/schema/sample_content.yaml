@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=../../../schema.json
+letter:
+  recommender_name: Prof. Jane Smith
+  recommender_title: Professor of Computer Science
+  recommender_organization: Massachusetts Institute of Technology
+  recommender_email: jsmith@mit.edu
+  recommender_phone: +1-617-555-0100
+  recommender_address: |
+    32 Vassar Street, Room 32-G744
+    Cambridge, MA 02139
+
+  candidate_name: John Doe
+  candidate_position: PhD Program in Machine Learning
+
+  recipient_name: Dr. Sarah Johnson
+  recipient_title: Director of Graduate Admissions
+  recipient_organization: Stanford University
+  recipient_address: |
+    Office of Graduate Admissions
+    Stanford University
+    Stanford, CA 94305
+
+  date: 2024-01-30
+  subject: Recommendation for John Doe - PhD Program Application
+  salutation: Dear Dr. Johnson
+  closing: Sincerely
+
+  opening_paragraph: |
+    I am writing to enthusiastically recommend John Doe for admission to your PhD program
+    in Machine Learning. I have known John for three years as his research advisor at MIT,
+    where he has worked in my laboratory on neural architecture search and efficient deep
+    learning systems. During this time, I have been consistently impressed by his exceptional
+    research abilities, intellectual curiosity, and collaborative spirit.
+
+  body_paragraphs:
+    - title: Research Excellence
+      content: |
+        John has demonstrated exceptional research capabilities throughout his time in my
+        laboratory. His thesis work on efficient neural architecture search has resulted in
+        three publications in top-tier conferences (NeurIPS, ICML, and CVPR), with one paper
+        receiving the **Best Student Paper Award** at NeurIPS 2023. His research has been cited
+        over 150 times, remarkable for a graduate student. What sets John apart is not just his
+        productivity, but his ability to identify important research questions and develop
+        elegant, practical solutions.
+
+    - title: Technical Skills and Innovation
+      content: |
+        John possesses a rare combination of theoretical depth and practical engineering skills.
+        He has made significant contributions to our open-source framework, which now has over
+        5,000 GitHub stars and is used by researchers worldwide. His code is consistently
+        well-documented, efficient, and maintainable. Beyond implementation, John has developed
+        novel theoretical frameworks that have advanced our understanding of neural architecture
+        search complexity.
+
+    - title: Key Accomplishments
+      bullets:
+        - Published 3 papers in top-tier conferences (NeurIPS, ICML, CVPR)
+        - Awarded Best Student Paper at NeurIPS 2023
+        - Received NSF Graduate Research Fellowship and Siebel Scholar recognition
+        - Maintained 4.0 GPA in graduate coursework while conducting full-time research
+        - Mentored 2 undergraduate students, both of whom published papers
+
+    - text: |
+        In addition to his research skills, John is an excellent communicator and collaborator.
+        He has presented his work at multiple international conferences and consistently receives
+        positive feedback for his clear, engaging presentations. Within our research group, he is
+        known for his willingness to help colleagues, his thoughtful feedback on others' work,
+        and his ability to foster productive discussions. He has co-organized our weekly reading
+        group and has been instrumental in creating a supportive, collaborative environment.
+
+  closing_paragraph: |
+    In summary, I give John my highest recommendation without reservation. He is among the
+    top 5% of students I have worked with in my 20-year career. I am confident that he will
+    make significant contributions to your program and to the field of machine learning more
+    broadly. He has the intellectual horsepower, work ethic, creativity, and interpersonal
+    skills to become a leading researcher in his field. Please feel free to contact me if
+    you have any questions or would like to discuss John's qualifications in more detail.
+
+  # Optional: Add signature and letterhead images
+  # signature_image: signature.png
+  # letterhead_image: mit_letterhead.png
+
+design:
+  theme: classic
+
+locale:
+  language: english
+
+settings:
+  current_date: 2024-01-30
